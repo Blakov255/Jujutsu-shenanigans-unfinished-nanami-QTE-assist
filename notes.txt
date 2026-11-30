@@ -1,0 +1,21 @@
+max hp min = 38 frames
+max hp max = 47 frames
+90 hp middle = 38 frames
+90 hp min = 34 frames
+90 hp max = 42 frames
+80 hp min = 30 frames
+80 hp max = 40 frames
+70 hp min = 28 frames
+70 hp max = 36 frames
+60 hp max = 32 frames
+60 hp mid = 28 frames
+
+
+in nicer format:
+
+max hp = 38-47 frames (starts at 0.63s)
+90 hp = 34-42 frames (starts at 0.56s)
+80 hp = 30-40 frames (starts at 0-5s)
+70 hp = 28-36 frames (starts at 0.46s)
+60 hp (estimated) = 24-32 frames (starts at 0.4s)
+
