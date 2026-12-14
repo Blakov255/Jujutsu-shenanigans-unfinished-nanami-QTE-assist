@@ -1,0 +1,18 @@
+https://stackoverflow.com/questions/75608323/how-do-i-solve-error-externally-managed-environment-every-time-i-use-pip-3
+
+
+basically::
+
+python -m venv my-venv (creates so dont use this one much)
+my-venv/bin/pip install xyz
+
+source my-venv/bin/activate.fish
+
+
+acc run this python -m pip install xyz
+
+
+cd ~/Documents/projects/jjs_nanami
+sudo ./my-venv/bin/python ./newercode.py
+
+this to run
